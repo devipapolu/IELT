@@ -1,0 +1,836 @@
+ul.re_order{
+	margin:0;
+	padding:10px 0 0 0;
+	float:left;
+	width:100%;
+	height:auto;
+	
+}
+
+ul.re_order li {
+width:auto;
+height:auto;
+padding:0px 0px 10px 10px; 
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#000000;
+margin:0;
+float:left;
+}
+ul.re_order li.welc {
+width:auto;
+height:auto;
+padding:0px 0px 10px 10px; 
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:16px;
+color:#09F;
+margin:0;
+float:left;
+}
+
+
+ul.re_order li.form_hedding {
+width:700px;
+height:auto;
+padding:0px 0px 10px 10px; 
+list-style-type:none;
+font:bold 14px Arial, Helvetica, sans-serif;
+font-size:14px;
+color:#F60;
+margin:0;
+float:left;
+}
+
+ul.re_order li label.re{
+	width:400px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+}
+ul.re_order li.sea_dce {
+width:700px;
+height:auto;
+padding:0px 0px 10px 10px; 
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#393;
+margin:0;
+float:left;
+}
+
+ul.re_order li.terms{
+width:490px;
+height:auto;
+padding:10px 0px 10px 10px; 
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#9B9B9B;
+margin:0;
+float:left;
+	
+}
+
+ul.re_order li.sin a{
+	color:#066;
+	padding:0 10px 0 10px;
+}
+ul.re_order li.sin a:hover{
+	color:#C00;
+}
+ul.re_order li.sin{
+width:397px;
+height:auto;
+text-align:right;
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#9B9B9B;
+margin:0;
+float:left;
+	
+}
+
+
+
+
+
+
+
+
+ul.re_order li.sid_hedding {
+width:100%;
+height:auto;
+padding:5px 0px 10px 10px; 
+list-style-type:none;
+font-size:14px;
+color:#F60;
+font-weight:bold;
+margin:0;
+float:left;
+}
+
+ul.re_order li label.errmes{
+float:left;
+width:269px;
+margin:3px 0 0 200px;
+padding:1px 10px 2px 15px;
+clear:both;
+height:auto;
+display:none;
+font-weight:normal;
+background-image:url(../images/close.jpg);
+background-repeat:no-repeat;
+background-position:0px left;
+font-family:Arial;
+font-size:12px;
+color:#F00;
+}
+
+
+ul.re_order li label.hint{
+float:left;
+width:270px;
+margin:2px 0 0 190px;
+padding:15px 10px 3px 10px;
+clear:both;
+display:none;
+height:auto;
+font-weight:normal;
+background-color:#d4dda8;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+background-image:url(../images/err_up.jpg);
+background-repeat:no-repeat;
+color:#000000
+}
+
+
+ul.re_order li label{float:left;width:100px; font-family:Arial, Helvetica, sans-serif;
+font-size:12px; font-weight:normal;
+color:#555555}
+ul.re_order li label.sub{float:left;width:170px; font-family:Arial, Helvetica, sans-serif;
+font-size:14px; font-weight:bold; 
+color:#707070}
+
+ul.re_order li label.diveder{ float:left;width:30px;}
+ul.re_order li input.text{width:150px; height:auto;}
+ul.re_order li input.text2{width:150px;height:auto;}
+
+ul.re_order li input.text4{width:70px; }
+
+
+ul.re_order li input.text1{width:180px;}
+ul.re_order li label span.star{float:left;width:8px; font-family:Arial;
+font-size:18px; font-weight:bold;
+color:#C00}
+
+ul.re_order li select.drop{width:195px; height:22px;}
+ul.re_order li select.drop2{width:75px; float:left;}
+ul.re_order li select.drop4{width:75px; float:left; margin:0 3px 0 0;}
+ul.re_order li select.drop3{width:75px; margin:0 10px 0 10px;float:left;}
+
+ul.re_order li textarea{width:195px;height:80px;}
+
+ul.re_order li.sub_button{
+	width:700px;
+	height:auto;
+	float:left;
+	padding:0 0 10px 0;
+	text-align:center;
+	
+}
+
+.warning_box{width:91.5%;clear:both;background:url(../images/warning.png) no-repeat left #fcfae9; min-width:700px;
+border:1px #e9e6c7 solid;background-position:15px 10px;padding:20px 20px 15px 60px;margin:0 0 10px 0; min-width:620px;}
+
+.valid_box{width:91.5%;clear:both;background:url(../images/valid.png) no-repeat left #edfce9;
+border:1px #cceac4 solid;background-position:15px 10px;padding:20px 20px 15px 60px;margin:0 0 10px 0; min-width:620px;}
+
+.error_box{width:91.5%;clear:both;background:url(../images/error.png) no-repeat left #fce9e9;
+border:1px #eac7c7 solid;background-position:15px 10px;padding:20px 20px 15px 60px;margin:0 0 10px 0; min-width:620px;}
+
+
+/*-------------------------------------Financial Advisory Firm Detail---------start------*/
+
+.forme_hedd{
+	width:500px;
+	height:41px;
+	float:left;
+	margin:10px 0 0 0;
+	background-image:url(../images/fome_menu_re.jpg);
+	background-repeat:repeat-x;
+}
+.forme_cont_midd{
+	width:476px;
+	height:34px;
+	float:left;
+	font-family:"Trebuchet MS";
+	font-size:16px;
+	color:#f4742b;
+	font-weight:bolder;
+	padding:7px 0 0 10px;
+	background-image:url(../images/fome_menu_bg.jpg);
+	background-position:left top;
+	background-repeat:no-repeat;
+	
+}
+.forme_cont_right{
+	width:14px;
+	height:41px;
+	float:left;
+	background-image:url(../images/fome_menu_right.jpg);
+	background-position:right top;
+	background-repeat:no-repeat;
+}
+
+
+.form_total{
+	width:800px;
+	height:auto;
+	float:left;
+	padding:0px 0 0px 0;
+	margin:2px 10px 0 10px;
+}
+ul.login_form{
+	width:auto;
+	height:auto;
+	float:left;
+	padding:0 0 0 10px;
+}
+ul.login_form li{
+	width:auto;
+	height:auto;
+	float:left;
+	padding:1px 0 1px 0;
+}
+
+
+ul.login_form li.hedder_mess a{
+	font-weight:bolder;
+	color:#39F;
+	padding:0 0 0 10px;
+}
+ul.login_form li.hedder_mess a:hover{
+	color:#F90;
+}
+ul.login_form li.login_list{
+	width:800px;
+	height:auto;
+	float:left;
+}
+
+
+ul.login_form li.login_list textarea.te_text{
+	width:440px;
+	height:100px;
+}
+
+ul.login_form .login_list label.field_name{
+	width:200px;
+	height:auto;
+	float:left;
+	color:#333;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	text-align:left;
+}
+ul.login_form .login_list label.field_name_financil{
+	width:120px;
+	height:auto;
+	float:left;
+	color:#333;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	text-align:left;
+}
+
+ul.login_form .login_list label.field_inputs_hedd{
+	width:185px;
+	height:auto;
+	float:left;
+	color:#0e9447;
+	font-weight:bold;
+	margin:0 5px 0 0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	text-align:left;
+}
+
+ul.login_form .login_list label.field_inputs_hedd_four{
+	width:145px;
+	height:auto;
+	float:left;
+	color:#0e9447;
+	font-weight:bold;
+	margin:0 5px 0 0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	text-align:left;
+}
+
+ul.login_form .login_list label.field_inputs_hedd_three{
+	width:160px;
+	height:auto;
+	float:left;
+	color:#0e9447;
+	font-weight:bold;
+	margin:0 5px 0 0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	text-align:left;
+}
+
+ul.login_form .login_list label.field_inputs_hedd2{
+	width:147px;
+	height:auto;
+	float:left;
+	color:#0e9447;
+	font-weight:bold;
+	margin:0 6px 0 0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	text-align:left;
+}
+
+
+ul.login_form li.login_input_list{
+	width:800px;
+	height:auto;
+	float:left;
+	padding:3px 0 0 0;
+}
+
+#ul .login_input_list input.text_feilds{
+	width:180px;
+	height:auto;
+	float:left;
+	color:#333;
+	margin:0 5px 0 0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	text-align:left;
+}
+
+
+ul.login_form .login_input_list input.text_feilds{
+	width:180px;
+	height:auto;
+	float:left;
+	color:#333;
+	margin:0 5px 0 0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	text-align:left;
+}
+ul.login_form .login_input_list input.text_feilds_four{
+	width:142px;
+	height:auto;
+	float:left;
+	color:#333;
+	margin:0 5px 0 0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	text-align:left;
+}
+
+ul.login_form .login_input_list input.text_feilds_two{
+	width:300px;
+	height:auto;
+	float:left;
+	color:#333;
+	margin:0 5px 0 0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	text-align:left;
+}
+
+ul.login_form .login_input_list input.text_feilds2{
+	width:143px;
+	height:auto;
+	float:left;
+	color:#333;
+	margin:0 5px 0 0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	text-align:left;
+}
+
+ul.login_form .login_list label.field_diveder{
+	width:10px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	text-align:left;
+}
+ul.login_form .login_list label.field_name2{
+	width:250px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	text-align:right;
+}
+ul.login_form .login_list label.field_name3{
+	width:230px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	text-align:right;
+	float:left;
+	color:#F60;
+}
+ul.login_form  li.shopping_ditals{
+	width:900px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	text-align:left;
+	padding:0;
+	margin:0;
+	float:left;
+	color:#F60;
+	border-bottom:#e0e0e0 solid 1px;
+}
+ul.login_form li.shopping_ditals label.field_name4{
+	width:230px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	text-align:left;
+	float:left;
+	color:#F60;
+	padding:8px 0 8px 10px;
+}
+ul.login_form li.shopping_ditals label.dureation{
+	width:150px;
+	height:auto;
+	float:left;
+	padding:8px 0 8px 0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	text-align:center;
+	float:left;
+	color:#333;
+	border-left:#e0e0e0 solid 1px;
+}
+ul.login_form li.shopping_ditals label.prise{
+	width:150px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	padding:8px 0 8px 0;
+	text-align:center;
+	float:left;
+	color:#333;
+	font-weight:normal;
+	border-left:#e0e0e0 solid 1px;
+}
+ul.login_form li.shopping_ditals label.subtotal{
+	width:150px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	padding:8px 0 8px 0;
+	text-align:center;
+	float:left;
+	color:#333;
+	font-weight:normal;
+	border-left:#e0e0e0 solid 1px;
+}
+ul.login_form li.shopping_ditals label.remove{
+	width:150px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	padding:8px 0 8px 0;
+	text-align:center;
+	float:left;
+	color:#333;
+	font-weight:normal;
+	border-left:#e0e0e0 solid 1px;
+}
+ul.login_form .login_list label.forgot{
+	width:auto;
+	height:auto;
+	float:left;
+	padding:10px 0 0 53px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	text-align:right;
+}
+ul.login_form .login_list label.forgot a{
+	color:#2790ce;
+	text-decoration:underline;
+}
+ul.login_form .login_list label.forgot a:hover{
+	color:#000000;
+	text-decoration:underline;
+}
+ul.login_form .login_list label.submit{
+	padding:0 0 0 50px;
+	float:left;
+	height:auto;
+	width:auto;
+	text-align:right;
+}
+ul.login_form li.login_list label.filed{
+	width:auto;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	margin:0 0 0 0px;
+	
+}
+ul.login_form li.login_list label.filed_advisor{
+	width:350px;
+	height:auto;
+	float:left;
+	clear:both;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	padding:2px 0 0 0;
+	margin:0 0 0 0px;
+	
+}
+
+ul.login_form li.login_list label.filed input.text_feild{
+	width:200px;
+	height:19px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+
+
+}
+ul.login_form li.login_input_list label.filed_2{
+	width:auto;
+	clear:both;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	margin:0 0 0 0px;
+	
+}
+ul.login_form li.login_input_list label.filed_3{
+	width:auto;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	margin:0 0 0 0px;
+	
+}
+
+ul.login_form li.login_input_list label.filed_3 input.ser_per_text_feild{
+	width:300px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+}
+
+ul.login_form li.login_input_list label.filed_3 input.ser_per_text_feild_news{
+	width:200px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+}
+
+ul.login_form li.login_input_list label.filed_2 input.ser_per_text_feild{
+	width:300px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+}
+ul.login_form li.login_input_list label.filed_2 input.ser_per_text_feild_news{
+	width:200px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+}
+
+ul.login_form li.login_list label.filed select.text_feild{
+	width:200px;
+	height:18px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+
+
+}
+
+
+ul.login_form li.login_list label.filed .filed_password{
+	width:167px;
+	float:left;
+	height:27px;
+	margin:0 0 0 10px;
+	color:#0558a2;
+	font-weight:normal;
+	font-size:11px;
+	text-align: center;
+	font-style: normal;
+	z-index: 2;
+	background-color:#F00;
+	background-image:url(../images/password_strength.jpg);
+	background-repeat:no-repeat;
+
+}
+.filed_password_bar{
+	width:100px;
+	float:left;
+	height:16px;
+	margin:5px 0 0 10px;
+	color:#0558a2;
+	font-weight:normal;
+	font-size:11px;
+	text-align:center;
+	font-style: normal;
+	z-index: 2;
+	background-color:#F00;
+	background-image:url(../images/password_strengthbar.jpg);
+	background-repeat:no-repeat;
+	
+}
+ul.login_form li.login_list label.filed .filed_mess{
+	width:auto;
+	max-height:300px;
+	float:left;
+	padding:5px 10px 5px 20px;
+	margin:0 0 0 10px;
+	color:#0558a2;
+	font-weight:normal;
+	font-size:11px;
+	font-style: normal;
+	z-index:2;
+	background-color:#d2effc;
+	display: none;
+	background-image:url(../images/fome_section_mess_icon.png);
+	background-repeat:no-repeat;
+}
+ul.login_form li.login_list label.filed_error{
+	width:auto;
+	max-height:300px;
+	float:left;
+	padding:5px 10px 5px 25px;
+	margin:0 0 0 10px;
+	color:#dd0c0c;
+	font-weight:normal;
+	font-size:11px;
+	font-style: normal;
+	z-index: 2;
+	display:none;
+	background-color:#f3cac7;
+	background-image:url(../images/fome_menu_error.jpg);
+	background-repeat:no-repeat;
+}
+ul.login_form li.login_list label.filed_icon{
+	width:auto;
+	float:left;
+	height:15px;
+	padding:5px 10px 5px 25px;
+	margin:0 0 0 10px;
+	color:#dd0c0c;
+	font-weight:normal;
+	font-size:12px;
+	font-style: normal;
+
+}
+
+
+
+
+
+
+ul.login_form li.login_list label.filed2{
+	width:auto;
+	height:25px;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	margin:0 0 0 20px;
+	background-image:url(../images/fome_input_bg_three.jpg);
+	background-repeat:no-repeat;
+}
+ul.login_form li.login_list label.filed2 input.text_feild{
+	width:150px;
+	height:19px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	border:#FFF solid 1px;
+}
+ul.login_form li.login_list label.filed2 input.text_feild_sm{
+	width:120px;
+	height:19px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	border:#FFF solid 1px;
+}
+ul.login_form li.login_list label.filed2 input.text_feild_bg{
+	width:250px;
+	height:19px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	border:#FFF solid 1px;
+}
+ul.login_form li.login_list label.filed2 select.text_feild{
+	width:137px;
+	height:18px;
+	float:left;
+	margin:2px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+
+}
+ul.login_form li.login_list label.filed2 .filed_mess{
+	width:auto;
+	float:left;
+	height:15px;
+	padding:5px 10px 5px 20px;
+	margin:0 0 0 10px;
+	color:#0558a2;
+	font-weight:normal;
+	font-size:11px;
+	font-style: normal;
+	z-index: 2;
+	background-color:#d2effc;
+	display: none;
+	background-image:url(../images/fome_section_mess_icon.png);
+	background-repeat:no-repeat;
+}
+ul.login_form li.form_hedding{
+	width:915px;
+	height:auto;
+	float:left;
+	font-family:"Trebuchet MS";
+	font-size:14px;
+	font-weight:bolder;
+	color:#2283c5;
+	padding:10px 0 0 25px;
+}
+
+.input_form{
+	width:500px;
+	height:auto;
+	float:left;
+}
+
+.two_inputs{
+	width:700px;
+	height:auto;
+	float:left;
+}
+.two_inputs_two{
+	width:500px;
+	height:auto;
+	float:left;
+}
+
+.two_inputs_two label.filed_5{
+	width:auto;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bolder;
+	margin:0 0 0 0px;
+	
+}
+.two_inputs_two label.filed_5 input.ser_per_text_feild{
+	width:150px;
+	float:left;
+	margin:0 5px 0 0;
+}
+.two_inputs_two label.filed_5 input.ser_per_text_feild2{
+	width:190px;
+	float:left;
+	margin:3px 5px 0 0;
+}
+/*-------------------------------------Financial Advisory Firm Detail---------end------*/

@@ -1,0 +1,178 @@
+ul.re_order{
+	margin:0;
+	padding:10px 0 0 0;
+	float:left;
+	width:720px;
+	height:auto;
+}
+
+ul.re_order li {
+width:480px;
+height:auto;
+padding:0px 0px 10px 10px; 
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:16px;
+color:#000000;
+margin:0;
+float:left;
+}
+ul.re_order li label.re{
+	width:400px;
+	height:auto;
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:16px;
+}
+ul.re_order li.sea_dce {
+width:700px;
+height:auto;
+padding:0px 0px 10px 10px; 
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:16px;
+color:#393;
+margin:0;
+float:left;
+}
+
+ul.re_order li.terms{
+width:490px;
+height:auto;
+padding:10px 0px 10px 10px; 
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:16px;
+color:#9B9B9B;
+margin:0;
+float:left;
+	
+}
+
+ul.re_order li.sin a{
+	color:#066;
+	padding:0 10px 0 10px;
+}
+ul.re_order li.sin a:hover{
+	color:#C00;
+}
+ul.re_order li.sin{
+width:397px;
+height:auto;
+text-align:right;
+list-style-type:none;
+font-family:Arial, Helvetica, sans-serif;
+font-size:16px;
+color:#9B9B9B;
+margin:0;
+float:left;
+	
+}
+
+
+ul.re_order li.sid_hedding {
+width:490px;
+height:auto;
+padding:5px 0px 10px 10px; 
+list-style-type:none;
+font-size:18px;
+color:#00adef;
+font-weight:bold;
+margin:0;
+float:left;
+}
+
+ul.re_order li label.errmes{
+float:left;
+width:269px;
+margin:3px 0 0 200px;
+padding:1px 10px 2px 15px;
+clear:both;
+height:auto;
+display:none;
+font-weight:normal;
+background-image:url(../images/close.jpg);
+background-repeat:no-repeat;
+background-position:0px left;
+font-family:Arial;
+font-size:16px;
+color:#F00;
+}
+
+
+ul.re_order li label.hint{
+float:left;
+width:270px;
+margin:2px 0 0 190px;
+padding:15px 10px 3px 10px;
+clear:both;
+display:none;
+height:auto;
+font-weight:normal;
+background-color:#d4dda8;
+font-family:Arial, Helvetica, sans-serif;
+font-size:16px;
+background-image:url(../images/err_up.jpg);
+background-repeat:no-repeat;
+color:#000000
+}
+
+
+ul.re_order li label{float:left;width:120px; font-family:Arial, Helvetica, sans-serif;
+font-size:16px; font-weight:normal;
+color:#555555}
+
+ul.re_order li label.reg_name{float:left;width:180px; font-family:Arial, Helvetica, sans-serif;
+font-size:16px; font-weight:bold;
+color:#555555}
+
+
+
+ul.re_order li label.sub{float:left;width:170px; font-family:Arial, Helvetica, sans-serif;
+font-size:16px; font-weight:bold; 
+color:#707070}
+
+ul.re_order li label.diveder{ float:left;width:10px;}
+ul.re_order li input.text{width:195px; height:22px;}
+ul.re_order li input.text2{width:195px; height:22px;}
+
+ul.re_order li input.text4{width:70px; }
+ul.re_order li label.details{width:190px; height:auto; text-align:justify;}
+
+ul.re_order li input.text1{width:180px;}
+ul.re_order li label span.star{float:left;width:8px; font-family:Arial;
+font-size:18px; font-weight:bold;
+color:#C00}
+
+ul.re_order li select.drop{width:195px; height:22px;}
+ul.re_order li select.drop2{width:75px; float:left;}
+ul.re_order li select.drop4{width:75px; float:left; margin:0 3px 0 0;}
+ul.re_order li select.drop3{width:75px; margin:0 10px 0 10px;float:left;}
+
+ul.re_order li textarea{width:195px;height:80px;}
+
+ul.re_order li.sub_button{
+	width:580px;
+	height:auto;
+	float:left;
+	padding:5px 0 10px 0;
+	text-align:center;
+	
+}
+
+.warning_box{width:91.5%;clear:both;background:url(../images/warning.png) no-repeat left #fcfae9; min-width:700px;
+border:1px #e9e6c7 solid;background-position:15px 10px;padding:20px 20px 15px 60px;margin:0 0 10px 0; min-width:620px;}
+
+.valid_box{width:91.5%;clear:both;background:url(../images/valid.png) no-repeat left #edfce9;
+border:1px #cceac4 solid;background-position:15px 10px;padding:20px 20px 15px 60px;margin:0 0 10px 0; min-width:620px;}
+
+.error_box{width:91.5%;clear:both;background:url(../images/error.png) no-repeat left #fce9e9;
+border:1px #eac7c7 solid;background-position:15px 10px;padding:20px 20px 15px 60px;margin:0 0 10px 0; min-width:620px;}
+
+
+
+
+.text-label {
+    color: #cdcdcd;  
+	}
+
